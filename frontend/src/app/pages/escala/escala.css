@@ -1,0 +1,7 @@
+:host {
+  display: block;
+  background-color: #a0a2a5; 
+  min-height: 100vh;         
+  padding: 24px;             
+  font-family: Arial, sans-serif;
+}

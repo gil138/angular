@@ -1,0 +1,42 @@
+<div class="escala-container">
+  <!-- Criação de escala -->
+  <h2>Gerenciamento de Escalas</h2>
+
+  <div class="acoes-topo">
+    <button class="btn-primario">Novo Cadastro</button>
+    <button class="btn-secundario">Ver Cadastros do Banco</button>
+  </div>
+
+  <div class="card-conteudo">
+    <h3>Selecionar Dados para a Escala</h3>
+    
+    <div class="form-grupo">
+      <label for="motorista">Motorista:</label>
+      <select id="motorista">
+        <option value="">Selecione o motorista...</option>
+        <option *ngFor="let m of motoristas" [value]="m.id">{{ m.nome }}</option>
+      </select>
+    </div>
+
+    <!-- Seletor de Ônibus -->
+    <div class="form-grupo">
+      <label for="onibus">Ônibus:</label>
+      <select id="onibus">
+        <option value="">Selecione o veículo...</option>
+        <option *ngFor="let o of onibus" [value]="o.id">{{ o.placa }}</option>
+      </select>
+    </div>
+
+    <!-- Seletor de Linha -->
+    <div class="form-grupo">
+      <label for="linha">Linha:</label>
+      <select id="linha">
+        <option value="">Selecione a linha...</option>
+        <option *ngFor="let l of linhas" [value]="l.id">{{ l.linha }}</option>
+      </select>
+    </div>
+
+    <button class="btn-salvar">Salvar Escala</button>
+  </div>
+  <pre>Teste de dados: {{ motoristas | json }}</pre>
+</div>
