@@ -1,14 +1,9 @@
-# --- DEPENDÊNCIAS ---
 node_modules/
 jspm_packages/
-
-# --- AMBIENTE E SEGURANÇA (MUITO IMPORTANTE) ---
 .env
 .env.local
 .env.*.local
 *.pem
-
-# --- LOGS E COMPilaÇÃO DO NODE ---
 logs
 *.log
 npm-debug.log*
@@ -18,15 +13,11 @@ pnpm-debug.log*
 lerna-debug.log*
 .npm
 .eslintcache
-
-# --- ANGULAR (Builds e arquivos locais) ---
 dist/
 tmp/
 out-tsc/
 bazel-out/
 .angular/
-
-
 .DS_Store
 Thumbs.db
 .vscode/
